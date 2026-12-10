@@ -11,135 +11,659 @@
 <title>مكتب فني مساحة | SurveyQuant</title>
 
 <style>
-:root{--navy:#0b2340;--navy2:#123b60;--blue:#176b96;--gold:#f9bf42;--aqua:#54d4d1;--ink:#172c40;--muted:#64778a;--paper:#f4f7fb;--line:#dce5ee;--white:#fff;--shadow:0 16px 45px #082b4812}
+:root{
+--navy:#0b2340;
+--navy2:#123b60;
+--blue:#176b96;
+--gold:#f9bf42;
+--aqua:#54d4d1;
+--ink:#172c40;
+--muted:#64778a;
+--paper:#f4f7fb;
+--line:#dce5ee;
+--white:#fff;
+--shadow:0 16px 45px #082b4812
+}
+
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.85}
+body{
+margin:0;
+background:var(--paper);
+color:var(--ink);
+font-family:Tahoma,Arial,sans-serif;
+line-height:1.85
+}
 a{color:inherit}
 img{max-width:100%;display:block}
 .wrap{width:min(1160px,92%);margin:auto}
 .muted{color:var(--muted)}
 
-header{position:sticky;top:0;z-index:20;background:#0b2340f5;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff20;color:#fff}
-.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px;position:relative}
-.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff}
-.logo{width:45px;height:45px;object-fit:cover;border-radius:14px;background:#fff;display:block;box-shadow:0 8px 20px #0002;border:1px solid #f9bf4280}
+header{
+position:sticky;
+top:0;
+z-index:20;
+background:#0b2340f5;
+backdrop-filter:blur(12px);
+border-bottom:1px solid #ffffff20;
+color:#fff
+}
+
+.nav{
+min-height:74px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:18px;
+position:relative
+}
+
+.brand{
+display:flex;
+align-items:center;
+gap:11px;
+text-decoration:none;
+color:#fff
+}
+
+.logo{
+width:45px;
+height:45px;
+object-fit:cover;
+border-radius:14px;
+background:#fff;
+display:block;
+box-shadow:0 8px 20px #0002;
+border:1px solid #f9bf4280
+}
+
 .brand strong{display:block;font-size:15px}
 .brand small{display:block;color:#c7d9e7;font-size:11px}
-.navlinks{display:flex;align-items:center;gap:17px;flex-wrap:wrap}
-.navlinks a{font-size:13px;text-decoration:none;color:#e5edf5}
-.navlinks a:hover,.footerlinks a:hover{color:var(--gold)}
-.nav-cta{padding:8px 13px;border-radius:10px;background:var(--gold)!important;color:var(--navy)!important;font-weight:800}
-.menu{display:none;border:1px solid #ffffff66;background:transparent;color:white;border-radius:10px;padding:8px 11px}
 
-.hero{overflow:hidden;color:#fff;background:radial-gradient(ellipse at 80% 12%,#20547d 0,transparent 42%),linear-gradient(125deg,#071728,#123b60 65%,#0b2340);padding:76px 0 68px;position:relative}
-.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#fff0 95%,#ffffff0d 96%),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:35px 35px;mask-image:linear-gradient(to left,black,transparent)}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}
-.eyebrow,.section-kicker{display:inline-block;padding:5px 12px;border-radius:99px;background:#ffffff16;border:1px solid #ffffff2a;color:#ffe6a6;font-size:12px;font-weight:800}
-.hero h1{font-size:clamp(34px,5vw,55px);line-height:1.35;margin:16px 0}
+.navlinks{
+display:flex;
+align-items:center;
+gap:17px;
+flex-wrap:wrap
+}
+
+.navlinks a{
+font-size:13px;
+text-decoration:none;
+color:#e5edf5
+}
+
+.navlinks a:hover,.footerlinks a:hover{color:var(--gold)}
+
+.nav-cta{
+padding:8px 13px;
+border-radius:10px;
+background:var(--gold)!important;
+color:var(--navy)!important;
+font-weight:800
+}
+
+.menu{
+display:none;
+border:1px solid #ffffff66;
+background:transparent;
+color:white;
+border-radius:10px;
+padding:8px 11px
+}
+
+/* Hero */
+
+.hero{
+overflow:hidden;
+color:#fff;
+background:
+radial-gradient(ellipse at 80% 12%,#20547d 0,transparent 42%),
+linear-gradient(125deg,#071728,#123b60 65%,#0b2340);
+padding:76px 0 68px;
+position:relative
+}
+
+.hero:before{
+content:"";
+position:absolute;
+inset:0;
+background-image:
+linear-gradient(#fff0 95%,#ffffff0d 96%),
+linear-gradient(90deg,#ffffff0d 1px,transparent 1px);
+background-size:35px 35px;
+mask-image:linear-gradient(to left,black,transparent)
+}
+
+.hero-grid{
+position:relative;
+display:grid;
+grid-template-columns:1.15fr .85fr;
+gap:38px;
+align-items:center
+}
+
+.eyebrow,.section-kicker{
+display:inline-block;
+padding:5px 12px;
+border-radius:99px;
+background:#ffffff16;
+border:1px solid #ffffff2a;
+color:#ffe6a6;
+font-size:12px;
+font-weight:800
+}
+
+.hero h1{
+font-size:clamp(34px,5vw,55px);
+line-height:1.35;
+margin:16px 0
+}
+
 .hero h1 span{color:var(--gold)}
-.hero-copy{font-size:17px;max-width:690px;color:#d4e0eb}
-.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:25px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 17px;border:1px solid transparent;border-radius:12px;text-decoration:none;font-weight:800;font-size:14px;cursor:pointer}
+
+.hero-copy{
+font-size:17px;
+max-width:690px;
+color:#d4e0eb
+}
+
+.actions{
+display:flex;
+gap:11px;
+flex-wrap:wrap;
+margin-top:25px
+}
+
+.btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:8px;
+padding:11px 17px;
+border:1px solid transparent;
+border-radius:12px;
+text-decoration:none;
+font-weight:800;
+font-size:14px;
+cursor:pointer
+}
+
 .btn-gold{background:var(--gold);color:var(--navy)}
 .btn-glass{background:#ffffff12;border-color:#ffffff45;color:#fff}
 .btn-blue{background:var(--navy2);color:#fff}
-.hero-points{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
-.hero-points span{font-size:12px;color:#dce7ef;background:#ffffff0c;border:1px solid #ffffff21;padding:6px 10px;border-radius:99px}
-.hero-visual{min-height:320px;position:relative;border:1px solid #ffffff25;border-radius:30px;background:linear-gradient(145deg,#ffffff16,#ffffff04);display:grid;place-items:center;overflow:hidden}
-.map-lines{position:absolute;inset:0;background:repeating-radial-gradient(ellipse at 47% 45%,transparent 0 17px,#ffffff15 18px 19px,transparent 20px 32px);opacity:.9}
-.survey-ring{width:205px;height:205px;position:relative;display:grid;place-items:center;border:1px solid #ffffff77;border-radius:50%;background:radial-gradient(circle,#f9bf4226,transparent 68%)}
-.survey-ring:before,.survey-ring:after{content:"";position:absolute;background:#ffffff55}
+
+.hero-points{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+margin-top:24px
+}
+
+.hero-points span{
+font-size:12px;
+color:#dce7ef;
+background:#ffffff0c;
+border:1px solid #ffffff21;
+padding:6px 10px;
+border-radius:99px
+}
+
+.hero-visual{
+min-height:320px;
+position:relative;
+border:1px solid #ffffff25;
+border-radius:30px;
+background:linear-gradient(145deg,#ffffff16,#ffffff04);
+display:grid;
+place-items:center;
+overflow:hidden
+}
+
+.map-lines{
+position:absolute;
+inset:0;
+background:repeating-radial-gradient(
+ellipse at 47% 45%,
+transparent 0 17px,
+#ffffff15 18px 19px,
+transparent 20px 32px
+);
+opacity:.9
+}
+
+.survey-ring{
+width:205px;
+height:205px;
+position:relative;
+display:grid;
+place-items:center;
+border:1px solid #ffffff77;
+border-radius:50%;
+background:radial-gradient(circle,#f9bf4226,transparent 68%)
+}
+
+.survey-ring:before,.survey-ring:after{
+content:"";
+position:absolute;
+background:#ffffff55
+}
+
 .survey-ring:before{width:255px;height:1px}
 .survey-ring:after{width:1px;height:255px}
-.instrument{font-size:78px;z-index:1;filter:drop-shadow(0 8px 12px #0005)}
-.visual-tag{position:absolute;bottom:17px;right:17px;left:17px;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;background:#071728a8;border:1px solid #ffffff20;border-radius:13px;padding:11px 13px}
+
+.instrument{
+font-size:78px;
+z-index:1;
+filter:drop-shadow(0 8px 12px #0005)
+}
+
+.visual-tag{
+position:absolute;
+bottom:17px;
+right:17px;
+left:17px;
+display:flex;
+justify-content:space-between;
+gap:10px;
+align-items:center;
+flex-wrap:wrap;
+background:#071728a8;
+border:1px solid #ffffff20;
+border-radius:13px;
+padding:11px 13px
+}
+
 .visual-tag strong{display:block}
 .visual-tag small{color:#cbdbe7}
 .visual-chip{font-size:11px;color:#ffe6a6}
 
-.trustbar{background:#fff;border-bottom:1px solid var(--line)}
-.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:17px 0}
-.trust-item{display:flex;align-items:center;justify-content:center;gap:9px;font-weight:700;font-size:13px;color:#36536a}
+/* Trust bar */
+
+.trustbar{
+background:#fff;
+border-bottom:1px solid var(--line)
+}
+
+.trust-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:12px;
+padding:17px 0
+}
+
+.trust-item{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:9px;
+font-weight:700;
+font-size:13px;
+color:#36536a
+}
+
 .trust-icon{font-size:21px}
 
 section{padding:68px 0}
-.section-head{text-align:center;max-width:780px;margin:0 auto 31px}
-.section-head .section-kicker{background:#e3eef6;border:0;color:#214e6b}
-.section-head h2{font-size:clamp(26px,3.6vw,36px);line-height:1.4;margin:12px 0}
-.section-head p{margin:0;color:var(--muted)}
 
-.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.project{background:#fff;border:1px solid var(--line);border-radius:18px;padding:21px;box-shadow:0 8px 25px #082b4809;transition:transform .18s,box-shadow .18s}
-.project:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
-.project-top{display:flex;align-items:center;gap:12px}
-.project-icon{width:46px;height:46px;display:grid;place-items:center;background:#eaf2f8;border-radius:14px;font-size:23px;flex-shrink:0}
-.project h3{font-size:17px;margin:0}
-.project p{font-size:13px;color:var(--muted);margin:12px 0}
-.project small{display:inline-block;color:#1f6488;background:#edf7fb;border-radius:99px;padding:4px 9px;font-size:11px}
+.section-head{
+text-align:center;
+max-width:780px;
+margin:0 auto 31px
+}
+
+.section-head .section-kicker{
+background:#e3eef6;
+border:0;
+color:#214e6b
+}
+
+.section-head h2{
+font-size:clamp(26px,3.6vw,36px);
+line-height:1.4;
+margin:12px 0
+}
+
+.section-head p{
+margin:0;
+color:var(--muted)
+}
+
+/* Project cards */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:18px
+}
+
+.project{
+display:flex;
+align-items:center;
+gap:16px;
+background:#fff;
+border:1px solid var(--line);
+border-radius:18px;
+padding:18px;
+box-shadow:0 8px 25px #082b4809;
+transition:transform .18s,box-shadow .18s;
+min-height:165px
+}
+
+.project:hover{
+transform:translateY(-3px);
+box-shadow:var(--shadow)
+}
+
+.project-image{
+width:112px;
+height:112px;
+flex:0 0 112px;
+object-fit:contain;
+border-radius:15px;
+background:#edf4f8;
+padding:7px
+}
+
+.project-content{
+min-width:0;
+flex:1
+}
+
+.project-content h3{
+font-size:17px;
+margin:0 0 7px;
+color:var(--navy)
+}
+
+.project-content p{
+font-size:13px;
+color:var(--muted);
+margin:0 0 9px
+}
+
+.project-content small{
+display:inline-block;
+color:#1f6488;
+background:#edf7fb;
+border-radius:99px;
+padding:4px 9px;
+font-size:11px
+}
+
+/* Formats */
 
 .formats-section{background:#eaf1f6}
-.formats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
-.format{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px 10px;text-align:center}
-.format strong{display:block;color:var(--navy);font-size:14px;direction:ltr}
-.format span{display:block;font-size:12px;color:var(--muted);margin-top:5px}
 
-.download-panel{background:linear-gradient(120deg,#0b2340,#164e72);border-radius:24px;padding:34px;color:#fff;display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:center;box-shadow:var(--shadow)}
+.formats{
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:12px
+}
+
+.format{
+background:#fff;
+border:1px solid var(--line);
+border-radius:15px;
+padding:18px 10px;
+text-align:center
+}
+
+.format strong{
+display:block;
+color:var(--navy);
+font-size:14px;
+direction:ltr
+}
+
+.format span{
+display:block;
+font-size:12px;
+color:var(--muted);
+margin-top:5px
+}
+
+/* Download */
+
+.download-panel{
+background:linear-gradient(120deg,#0b2340,#164e72);
+border-radius:24px;
+padding:34px;
+color:#fff;
+display:grid;
+grid-template-columns:1.1fr .9fr;
+gap:26px;
+align-items:center;
+box-shadow:var(--shadow)
+}
+
 .download-panel .section-kicker{color:#ffdd83}
-.download-panel h2{font-size:clamp(26px,3.4vw,35px);margin:10px 0}
+
+.download-panel h2{
+font-size:clamp(26px,3.4vw,35px);
+margin:10px 0
+}
+
 .download-panel p{color:#d4e1eb}
-.download-meta{display:flex;gap:9px;flex-wrap:wrap}
-.download-meta span{font-size:11px;color:#e3edf5;border:1px solid #ffffff30;border-radius:99px;padding:5px 9px}
-.download-action{display:flex;flex-direction:column;gap:11px;align-items:stretch}
-.download-action small{font-size:12px;color:#c8d7e3}
 
-.trial-card{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}
-.trial-panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow)}
-.trial-panel h3{margin:8px 0;color:var(--navy)}
-.trial-panel p{margin:8px 0;color:var(--muted);font-size:14px}
-.trial-email{display:inline-block;direction:ltr;unicode-bidi:embed;font-weight:800;color:var(--blue);overflow-wrap:anywhere;margin:8px 0}
-.trial-label{display:inline-block;padding:4px 11px;border-radius:999px;background:#fff2cc;color:#795300;font-weight:800;font-size:.8rem}
+.download-meta{
+display:flex;
+gap:9px;
+flex-wrap:wrap
+}
 
-.about-box{background:#fff;border:1px solid var(--line);padding:27px;border-radius:18px;text-align:center;max-width:850px;margin:auto}
-.about-box p{color:var(--muted);margin-bottom:0}
+.download-meta span{
+font-size:11px;
+color:#e3edf5;
+border:1px solid #ffffff30;
+border-radius:99px;
+padding:5px 9px
+}
 
-.legal-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.legal{background:#fff;border:1px solid var(--line);border-radius:17px;padding:23px}
+.download-action{
+display:flex;
+flex-direction:column;
+gap:11px;
+align-items:stretch
+}
+
+.download-action small{
+font-size:12px;
+color:#c8d7e3
+}
+
+/* Contact */
+
+.trial-card{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:18px;
+align-items:stretch
+}
+
+.trial-panel{
+background:#fff;
+border:1px solid var(--line);
+border-radius:18px;
+padding:24px;
+box-shadow:var(--shadow)
+}
+
+.trial-panel h3{
+margin:8px 0;
+color:var(--navy)
+}
+
+.trial-panel p{
+margin:8px 0;
+color:var(--muted);
+font-size:14px
+}
+
+.trial-email{
+display:inline-block;
+direction:ltr;
+unicode-bidi:embed;
+font-weight:800;
+color:var(--blue);
+overflow-wrap:anywhere;
+margin:8px 0
+}
+
+.trial-label{
+display:inline-block;
+padding:4px 11px;
+border-radius:999px;
+background:#fff2cc;
+color:#795300;
+font-weight:800;
+font-size:.8rem
+}
+
+/* About and legal */
+
+.about-box{
+background:#fff;
+border:1px solid var(--line);
+padding:27px;
+border-radius:18px;
+text-align:center;
+max-width:850px;
+margin:auto
+}
+
+.about-box p{
+color:var(--muted);
+margin-bottom:0
+}
+
+.legal-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:18px
+}
+
+.legal{
+background:#fff;
+border:1px solid var(--line);
+border-radius:17px;
+padding:23px
+}
+
 .legal h3{margin-top:0}
-.legal p,.legal li{font-size:13px;color:#526779}
+
+.legal p,.legal li{
+font-size:13px;
+color:#526779
+}
+
 .legal ul{padding-right:20px}
 .legal a{color:var(--blue);overflow-wrap:anywhere}
 
-footer{background:#071728;color:#fff;padding:31px 0 18px}
-.footer-main{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;flex-wrap:wrap}
+/* Footer */
+
+footer{
+background:#071728;
+color:#fff;
+padding:31px 0 18px
+}
+
+.footer-main{
+display:flex;
+align-items:flex-start;
+justify-content:space-between;
+gap:24px;
+flex-wrap:wrap
+}
+
 .footer-brand{font-weight:800}
-.footer-brand small{display:block;color:#bdccda;font-weight:400}
-.footerlinks{display:flex;gap:14px;flex-wrap:wrap}
-.footerlinks a{font-size:12px;color:#d8e3ec;text-decoration:none}
-.copyright{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid #ffffff20;margin-top:24px;padding-top:15px;color:#aabaca;font-size:11px}
+
+.footer-brand small{
+display:block;
+color:#bdccda;
+font-weight:400
+}
+
+.footerlinks{
+display:flex;
+gap:14px;
+flex-wrap:wrap
+}
+
+.footerlinks a{
+font-size:12px;
+color:#d8e3ec;
+text-decoration:none
+}
+
+.copyright{
+display:flex;
+justify-content:space-between;
+gap:10px;
+flex-wrap:wrap;
+border-top:1px solid #ffffff20;
+margin-top:24px;
+padding-top:15px;
+color:#aabaca;
+font-size:11px
+}
+
+/* Responsive */
 
 @media(max-width:900px){
 .navlinks{gap:10px}
 .navlinks a{font-size:12px}
 .hero-grid{gap:20px}
-.projects{grid-template-columns:repeat(2,1fr)}
 .formats{grid-template-columns:repeat(3,1fr)}
 }
 
 @media(max-width:720px){
-.navlinks{display:none;position:absolute;top:74px;left:0;right:0;padding:15px;background:var(--navy);border:1px solid #ffffff20;border-radius:0 0 14px 14px;align-items:stretch;flex-direction:column}
+.navlinks{
+display:none;
+position:absolute;
+top:74px;
+left:0;
+right:0;
+padding:15px;
+background:var(--navy);
+border:1px solid #ffffff20;
+border-radius:0 0 14px 14px;
+align-items:stretch;
+flex-direction:column
+}
+
 .navlinks.open{display:flex}
 .navlinks a{padding:6px}
 .menu{display:block}
+
 .hero-grid,.download-panel{grid-template-columns:1fr}
 .hero-visual{min-height:260px}
+
 .trust-grid{grid-template-columns:repeat(2,1fr)}
 .trial-card,.legal-grid{grid-template-columns:1fr}
 .projects{grid-template-columns:1fr}
 .formats{grid-template-columns:repeat(2,1fr)}
+
 section{padding:52px 0}
 .download-panel{padding:24px}
 .footer-main{flex-direction:column}
+
+.project{gap:12px;padding:14px}
+.project-image{
+width:90px;
+height:90px;
+flex-basis:90px
+}
+.project-content h3{font-size:15px}
+.project-content p{font-size:12px}
+}
+
+@media(max-width:380px){
+.project-image{
+width:76px;
+height:76px;
+flex-basis:76px
+}
 }
 </style>
 </head>
@@ -148,6 +672,7 @@ section{padding:52px 0}
 
 <header>
 <div class="wrap nav">
+
 <a class="brand" href="#top" aria-label="SurveyQuant الرئيسية">
 <img class="logo" id="appLogo" src="" alt="شعار SurveyQuant" width="45" height="45" fetchpriority="high">
 <span>
@@ -165,6 +690,7 @@ section{padding:52px 0}
 <a href="#about">عن التطبيق</a>
 <a class="nav-cta" href="#download">تحميل التطبيق</a>
 </nav>
+
 </div>
 </header>
 
@@ -172,6 +698,7 @@ section{padding:52px 0}
 
 <section class="hero">
 <div class="wrap hero-grid">
+
 <div>
 <span class="eyebrow">دقة في القياس · خبرة في التنفيذ</span>
 
@@ -207,98 +734,120 @@ section{padding:52px 0}
 <span class="visual-chip">GIS · CAD · Surveying</span>
 </div>
 </div>
+
 </div>
 </section>
 
 <div class="trustbar">
 <div class="wrap trust-grid">
-<div class="trust-item"><span class="trust-icon">📏</span> حسابات مساحية</div>
-<div class="trust-item"><span class="trust-icon">🧮</span> حصر الكميات</div>
-<div class="trust-item"><span class="trust-icon">🗂️</span> قراءة وتحويل الملفات</div>
-<div class="trust-item"><span class="trust-icon">🧭</span> الإسقاط وتوجيه اللوحات</div>
+<div class="trust-item"><span class="trust-icon">📐</span> عشرة مشروعات داخل التطبيق</div>
+<div class="trust-item"><span class="trust-icon">🧮</span> حسابات مساحية وهندسية</div>
+<div class="trust-item"><span class="trust-icon">🗂️</span> تحويل وفلترة الملفات</div>
+<div class="trust-item"><span class="trust-icon">📥</span> إسقاط واستخراج بيانات</div>
 </div>
 </div>
 
+<!-- المشروعات الموجودة في التطبيق فقط -->
+
 <section id="projects">
 <div class="wrap">
+
 <div class="section-head">
 <span class="section-kicker">داخل التطبيق</span>
 <h2>مشروعات وأدوات لمهام المكتب الفني</h2>
-<p>تعريف مختصر بالأدوات الأساسية في SurveyQuant. تختلف الوظائف المتاحة حسب المشروع وصيغة الملف والإصدار المثبّت.</p>
+<p>تعرف على المشروعات الموجودة داخل تطبيق SurveyQuant واستخدام كل مشروع باختصار.</p>
 </div>
 
 <div class="projects">
 
 <article class="project">
-<div class="project-top"><div class="project-icon">🧮</div><h3>حساب الكميات</h3></div>
-<p>أدوات لحساب كميات الطبقات ومقارنة طبقتين وإظهار بيانات كل طبقة والفرق بينهما، بما في ذلك القطع والردم.</p>
-<small>حصر كميات · مقارنة مناسيب</small>
+<img class="project-image" data-symbol="🧮" alt="صورة توضيحية لحساب الكميات" loading="lazy">
+<div class="project-content">
+<h3>حساب الكميات</h3>
+<p>يساعدك على حساب ومراجعة كميات الأعمال المساحية ومقارنة المناسيب والطبقات حسب البيانات المتاحة.</p>
+<small>حصر ومراجعة الكميات</small>
+</div>
 </article>
 
 <article class="project">
-<div class="project-top"><div class="project-icon">📍</div><h3>استخراج المناسيب بالـLayer</h3></div>
-<p>قراءة بيانات المناسيب المرتبطة بطبقات الرسم لتسهيل المراجعة وتجهيز بيانات العمل المساحي.</p>
-<small>CAD Layers · Elevations</small>
+<img class="project-image" data-symbol="📏" alt="صورة توضيحية لاستخراج المناسيب بالطبقات" loading="lazy">
+<div class="project-content">
+<h3>استخراج المناسيب بالـ Layer</h3>
+<p>استخراج قيم المناسيب المرتبطة بطبقات الرسم لتسهيل مراجعتها والاستفادة منها في العمل.</p>
+<small>قراءة بيانات الطبقات</small>
+</div>
 </article>
 
 <article class="project">
-<div class="project-top"><div class="project-icon">🧭</div><h3>توجيه اللوحة</h3></div>
-<p>أدوات لمطابقة نقاط التحكم وضبط اتجاه اللوحة وموضعها بالاعتماد على النقاط المرجعية.</p>
-<small>نقاط تحكم · توجيه الرسم</small>
+<img class="project-image" data-symbol="🛣️" alt="صورة توضيحية لمشروع الطرق" loading="lazy">
+<div class="project-content">
+<h3>مشروع الطرق</h3>
+<p>أدوات مساعدة لأعمال الطرق مثل المحطات والمناسيب والحسابات المرتبطة بمسار الطريق.</p>
+<small>محطات ومناسيب الطرق</small>
+</div>
 </article>
 
 <article class="project">
-<div class="project-top"><div class="project-icon">🛣️</div><h3>مشروع الطرق</h3></div>
-<p>حسابات خاصة بمحطات الطريق ومناسيبه وخيارات الميل، لدعم أعمال التصميم والمراجعة المساحية.</p>
-<small>محطات · مناسيب · ميول</small>
+<img class="project-image" data-symbol="💧" alt="صورة توضيحية للصرف والمواسير" loading="lazy">
+<div class="project-content">
+<h3>الصرف والمواسير</h3>
+<p>تنظيم ومراجعة بيانات خطوط الصرف والمواسير ومناسيبها وفق مدخلات المشروع.</p>
+<small>بيانات الشبكات والمناسيب</small>
+</div>
 </article>
 
 <article class="project">
-<div class="project-top"><div class="project-icon">💧</div><h3>الصرف والمواسير</h3></div>
-<p>تنظيم مدخلات مناسيب وخطوط المواسير وإعداد النتائج الحسابية في صورة جداول للمراجعة.</p>
-<small>مناسيب · بيانات المواسير</small>
+<img class="project-image" data-symbol="📐" alt="صورة توضيحية لحساب مساحات الأراضي" loading="lazy">
+<div class="project-content">
+<h3>حساب مساحات الأراضي</h3>
+<p>حساب مساحة الأرض من الإحداثيات أو البيانات الهندسية التي تدخلها للمشروع.</p>
+<small>مساحات وإحداثيات</small>
+</div>
 </article>
 
 <article class="project">
-<div class="project-top"><div class="project-icon">📐</div><h3>حساب مساحات الأراضي</h3></div>
-<p>حساب مساحة الأرض باستخدام الإحداثيات أو أطوال الأضلاع وفق البيانات المتاحة.</p>
-<small>إحداثيات · أطوال أضلاع</small>
+<img class="project-image" data-symbol="🔄" alt="صورة توضيحية لتحويل الملفات إلى DXF" loading="lazy">
+<div class="project-content">
+<h3>تحويل الملفات إلى DXF</h3>
+<p>تحويل ملفات البيانات المساحية المدعومة إلى ملف DXF لاستخدامه وفتحه في برامج CAD.</p>
+<small>تحويل إلى DXF</small>
+</div>
 </article>
 
 <article class="project">
-<div class="project-top"><div class="project-icon">🧱</div><h3>حساب كمية الخرسانة</h3></div>
-<p>حسابات للكميات من حدود الرسم أو من إدخال الإحداثيات، مع تجهيز المخرجات المتاحة للمشروع.</p>
-<small>مساحات · سمك · كميات</small>
+<img class="project-image" data-symbol="🧹" alt="صورة توضيحية لفلترة الملفات" loading="lazy">
+<div class="project-content">
+<h3>فلترة الملفات</h3>
+<p>تنقية ملفات البيانات وتجميعها وإزالة التكرار عند توفره، لتجهيز ملف أوضح للعمل.</p>
+<small>تنقية وتجهيز البيانات</small>
+</div>
 </article>
 
 <article class="project">
-<div class="project-top"><div class="project-icon">🔄</div><h3>تحويل الملفات إلى DXF</h3></div>
-<p>تحويل ملفات بيانات المساحة المدعومة إلى لوحة DXF تساعد في متابعة النقاط وتسمياتها داخل برامج CAD.</p>
-<small>SDR · PNT · TXT · CSV → DXF</small>
+<img class="project-image" data-symbol="📥" alt="صورة توضيحية لإسقاط الملفات" loading="lazy">
+<div class="project-content">
+<h3>إسقاط الملفات</h3>
+<p>إسقاط بيانات ملف مساحي على لوحة الرسم المطلوبة لتجهيز البيانات في موضعها.</p>
+<small>إسقاط البيانات على اللوحات</small>
+</div>
 </article>
 
 <article class="project">
-<div class="project-top"><div class="project-icon">🧹</div><h3>فلترة الملفات</h3></div>
-<p>دمج ملفات النقاط وإزالة السجلات المتكررة عند دعمها، ثم تجهيز ملف موحد بالصيغة المختارة.</p>
-<small>دمج · تنقية · إخراج</small>
+<img class="project-image" data-symbol="📄" alt="صورة توضيحية لتحويل PDF إلى DXF" loading="lazy">
+<div class="project-content">
+<h3>تحويل PDF إلى DXF</h3>
+<p>تحويل محتوى ملفات PDF إلى ملف DXF للاستفادة منه داخل برامج الرسم الهندسي.</p>
+<small>PDF إلى DXF</small>
+</div>
 </article>
 
 <article class="project">
-<div class="project-top"><div class="project-icon">📂</div><h3>استخراج الملفات وبيانات الرسم</h3></div>
-<p>أدوات للتعامل مع ملفات الرسم وقراءة بيانات اللوحات وتجهيز ما يلزم من معلومات للمشروع.</p>
-<small>ملفات رسم · بيانات CAD</small>
-</article>
-
-<article class="project">
-<div class="project-top"><div class="project-icon">📥</div><h3>إسقاط الملفات</h3></div>
-<p>إسقاط بيانات المساحة على لوحة مرجعية لدعم نقل النقاط والبيانات إلى الرسم المطلوب.</p>
-<small>ملف مساحي · لوحة مرجعية</small>
-</article>
-
-<article class="project">
-<div class="project-top"><div class="project-icon">⚙️</div><h3>إعدادات المشروع</h3></div>
-<p>خيارات لضبط مظهر المخرجات مثل النصوص والعلامات والألوان، مع ترك قرار حفظ الإعدادات للمستخدم حسب الخيارات المتاحة.</p>
-<small>إخراج اللوحات · تفضيلات المشروع</small>
+<img class="project-image" data-symbol="📊" alt="صورة توضيحية لاستخراج البيانات" loading="lazy">
+<div class="project-content">
+<h3>استخراج البيانات</h3>
+<p>استخراج البيانات والمعلومات المتاحة من الملفات وتجهيزها للمراجعة والاستخدام.</p>
+<small>قراءة واستخراج البيانات</small>
+</div>
 </article>
 
 </div>
@@ -307,6 +856,7 @@ section{padding:52px 0}
 
 <section class="formats-section" id="formats">
 <div class="wrap">
+
 <div class="section-head">
 <span class="section-kicker">ملفات ومخرجات</span>
 <h2>التعامل مع صيغ مساحية شائعة</h2>
@@ -320,11 +870,13 @@ section{padding:52px 0}
 <div class="format"><strong>CSV</strong><span>بيانات جدولية</span></div>
 <div class="format"><strong>PDF / JPG / PNG</strong><span>تقارير وصور حسب الوظيفة</span></div>
 </div>
+
 </div>
 </section>
 
 <section id="download">
 <div class="wrap">
+
 <div class="download-panel">
 
 <div>
@@ -378,6 +930,7 @@ section{padding:52px 0}
 
 <section id="about">
 <div class="wrap">
+
 <div class="section-head">
 <span class="section-kicker">عن المشروع</span>
 <h2>مكتب فني مساحة · SurveyQuant</h2>
@@ -388,6 +941,7 @@ section{padding:52px 0}
 <strong>ملاحظة مهمة</strong>
 <p>تختلف الوظائف المتاحة حسب إصدار التطبيق ونوع الملف. راجع النتائج الحسابية والمدخلات ووحدات القياس فنيًا قبل اعتماد أي نتيجة في أعمال التنفيذ.</p>
 </div>
+
 </div>
 </section>
 
@@ -461,21 +1015,63 @@ section{padding:52px 0}
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 
-// استعادة صورة شعار SurveyQuant من نسخة موثقة في سجل GitHub القديم.
+/* إنشاء الرسومات التوضيحية لكل مشروع */
+document.querySelectorAll('.project-image[data-symbol]').forEach((img,index)=>{
+  const symbol=img.dataset.symbol;
+
+  const svg=`
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#dcecf5"/>
+        <stop offset="1" stop-color="#f8fbfd"/>
+      </linearGradient>
+    </defs>
+
+    <rect x="5" y="5" width="150" height="150" rx="22" fill="url(#g)"/>
+
+    <path d="M25 112 55 82l22 16 35-46 24 24"
+      fill="none" stroke="#176b96" stroke-width="5"
+      stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+
+    <path d="M25 126h110M25 36h38"
+      stroke="#9ab7c9" stroke-width="3" stroke-linecap="round"/>
+
+    <circle cx="112" cy="52" r="24"
+      fill="#fff" stroke="#54b9c1" stroke-width="3"/>
+
+    <text x="112" y="62" font-size="29" text-anchor="middle">${symbol}</text>
+
+    <circle cx="43" cy="52" r="5" fill="#f0b638"/>
+    <circle cx="133" cy="111" r="5" fill="#f0b638"/>
+  </svg>`;
+
+  img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+});
+
+/* استعادة شعار SurveyQuant */
 (async()=>{
   const logo=document.getElementById('appLogo');
+
   const historic='https://raw.githubusercontent.com/aboabdalla72229-hash/surveyquant-website/8beee7a5a656fc7f53ef02f4c686ea34a664bca6/index.html';
+
   try{
     const response=await fetch(historic,{cache:'force-cache'});
+
     if(!response.ok) throw new Error('logo source unavailable');
+
     const html=await response.text();
+
     const match=html.match(/<img\b[^>]*src="(data:image\/webp;base64,[^"]+)"[^>]*alt="شعار SurveyQuant"/);
+
     if(match && logo) logo.src=match[1];
+
   }catch(error){
     if(logo) logo.alt='SurveyQuant';
   }
 })();
 
+/* قائمة الهاتف */
 const menuBtn=document.getElementById('menuBtn');
 const navlinks=document.getElementById('navlinks');
 
