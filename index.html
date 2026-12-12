@@ -123,7 +123,7 @@ section{padding:68px 0}
 .trial-label{display:inline-block;padding:4px 11px;border-radius:999px;background:#fff2cc;color:#795300;font-weight:800;font-size:.8rem}
 .about-box{background:#fff;border:1px solid var(--line);padding:27px;border-radius:18px;text-align:center;max-width:850px;margin:auto}
 .about-box p{color:var(--muted);margin-bottom:0}
-.legal-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.legal-grid{display:grid;grid-template-columns:1fr;gap:18px}
 .legal{background:#fff;border:1px solid var(--line);border-radius:17px;padding:23px}
 .legal h3{margin-top:0}
 .legal p,.legal li{font-size:13px;color:#526779}
@@ -377,18 +377,13 @@ section{padding:52px 0}
 <div class="section-head">
 <span class="section-kicker">الخصوصية والشروط</span>
 <h2>معلومات قانونية</h2>
-<p>يمكنك قراءة سياسة الخصوصية وسياسة الاسترداد المنشورتين على الموقع.</p>
+<p>يمكنك قراءة سياسة الخصوصية المنشورة على الموقع.</p>
 </div>
 <div class="legal-grid">
 <article class="legal">
 <h3>سياسة الخصوصية</h3>
 <p>قد يختار المستخدم ملفات من جهازه لمعالجتها باستخدام وظائف التطبيق وإنشاء ملفات ناتجة عنها. راجع أذونات الإصدار المثبّت والخدمات المرتبطة به قبل افتراض عدم جمع أو إرسال أي بيانات.</p>
 <a class="btn btn-blue" href="privacy-policy.html">قراءة سياسة الخصوصية</a>
-</article>
-<article class="legal">
-<h3>سياسة الاسترداد</h3>
-<p>اطّلع على السياسة المنشورة على الموقع للحصول على تفاصيلها وشروطها.</p>
-<a class="btn btn-blue" href="refund-policy.html">قراءة سياسة الاسترداد</a>
 </article>
 </div>
 </div>
@@ -409,7 +404,6 @@ section{padding:52px 0}
 <a href="#ratings">التقييمات</a>
 <a href="#trial">التواصل</a>
 <a href="privacy-policy.html">سياسة الخصوصية</a>
-<a href="refund-policy.html">سياسة الاسترداد</a>
 <a href="mailto:abo.abdalla72229@gmail.com">تواصل معنا</a>
 <a href="https://github.com/aboabdalla72229-hash/SurveyQuantAndroid_v1.0.57" target="_blank" rel="noopener">مستودع التطبيق</a>
 </nav>
@@ -500,8 +494,8 @@ function getVisitorId(){
  let id=localStorage.getItem(key);
 
  if(!id){
-  id=(crypto&&crypto.randomUUID)
-   ?crypto.randomUUID()
+  id=(window.crypto&&window.crypto.randomUUID)
+   ?window.crypto.randomUUID()
    :'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{
      const r=Math.random()*16|0;
      return(c==='x'?r:(r&3|8)).toString(16);
@@ -573,7 +567,7 @@ async function supabaseRpc(name,body){
 
  if(!response.ok){
   const message=await response.text();
-  throw new Error(message||`Supabase ${response.status}`);
+  throw new Error(`HTTP ${response.status}: ${message||'Supabase error'}`);
  }
 
  return response.json();
@@ -586,7 +580,7 @@ async function loadRatings(){
   displayStats(stats);
   ratingStatus.textContent='اختار من نجمة إلى خمس نجوم لتسجيل تقييمك.';
  }catch(error){
-  ratingStatus.textContent='تعذر تحميل التقييمات. تأكد من إعدادات قاعدة البيانات ثم حدّث الصفحة.';
+  ratingStatus.textContent='تعذر تحميل التقييمات: '+String(error?.message||error).slice(0,260);
   console.error('SurveyQuant ratings:',error);
  }
 }
@@ -617,7 +611,7 @@ document.getElementById('rateControls').addEventListener('click',async event=>{
   ratingStatus.textContent='تم حفظ تقييمك بنجاح. يمكنك تغييره في أي وقت من هذا المتصفح.';
 
  }catch(error){
-  ratingStatus.textContent='لم يتم حفظ التقييم. تأكد من اتصال قاعدة البيانات وحاول مرة أخرى.';
+  ratingStatus.textContent='فشل حفظ التقييم: '+String(error?.message||error||'خطأ غير معروف').slice(0,260);
   console.error('SurveyQuant submit rating:',error);
 
  }finally{
