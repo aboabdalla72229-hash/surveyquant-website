@@ -483,7 +483,7 @@ navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
 /* إعداد Supabase */
 const SUPABASE_URL='https://tfqpbixvmdybrnjahmzi.supabase.co';
 
-const SUPABASE_ANON_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRmcXBiaXh2bWR5YnJuamFobXppIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcwNzY5MDcsImV4cCI6MjExMjY1MjkwN30.XCrpF1Tqnh2-f-nB4mGkqxmv9kmI1_ztbAsFcUoc2s';
+const SUPABASE_PUBLISHABLE_KEY='sb_publishable_-UNknCVedWxn4TAI5TGqNA_ZhZJzWQy';
 
 const ratingStatus=document.getElementById('ratingStatus');
 let myRating=0;
@@ -557,8 +557,7 @@ async function supabaseRpc(name,body){
   {
    method:'POST',
    headers:{
-    apikey:SUPABASE_ANON_KEY,
-    Authorization:`Bearer ${SUPABASE_ANON_KEY}`,
+    apikey:SUPABASE_PUBLISHABLE_KEY,
     'Content-Type':'application/json'
    },
    body:JSON.stringify(body||{})
