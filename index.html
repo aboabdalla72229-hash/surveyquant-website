@@ -1,68 +1,631 @@
+
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b2340">
-<meta name="description" content="مكتب فني مساحة SurveyQuant الإصدار 1.0.224: تطبيق أندرويد مجاني لأعمال المساحة وحصر الكميات والمناسيب وملفات CAD واستخراج البيانات.">
+<meta name="description" content="مكتب فني مساحة SurveyQuant، تطبيق أندرويد مجاني لأعمال المساحة وحصر الكميات وملفات CAD واستخراج البيانات.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://aboabdalla72229-hash.github.io/surveyquant-website/">
 <title>مكتب فني مساحة | SurveyQuant</title>
+
 <style>
-:root{--navy:#0b2340;--navy2:#123b60;--blue:#176b96;--gold:#f9bf42;--aqua:#54d4d1;--ink:#172c40;--muted:#64778a;--paper:#f4f7fb;--line:#dce5ee;--white:#fff;--shadow:0 16px 45px #082b4812}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.85}a{color:inherit}.wrap{width:min(1160px,92%);margin:auto}.muted{color:var(--muted)}
-header{position:sticky;top:0;z-index:20;background:#0b2340f5;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff20;color:#fff}.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px;position:relative}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff}.brand-mark{width:45px;height:45px;display:grid;place-items:center;border-radius:14px;background:var(--gold);color:var(--navy);font-size:25px;font-weight:900}.brand strong{display:block;font-size:15px}.brand small{display:block;color:#c7d9e7;font-size:11px}.navlinks{display:flex;align-items:center;gap:17px;flex-wrap:wrap}.navlinks a{font-size:13px;text-decoration:none;color:#e5edf5}.navlinks a:hover,.footerlinks a:hover{color:var(--gold)}.nav-cta{padding:8px 13px;border-radius:10px;background:var(--gold)!important;color:var(--navy)!important;font-weight:800}.menu{display:none;border:1px solid #ffffff66;background:transparent;color:white;border-radius:10px;padding:8px 11px}
-.hero{overflow:hidden;color:#fff;background:radial-gradient(ellipse at 80% 12%,#20547d 0,transparent 42%),linear-gradient(125deg,#071728,#123b60 65%,#0b2340);padding:76px 0 68px;position:relative}.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#fff0 95%,#ffffff0d 96%),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:35px 35px;mask-image:linear-gradient(to left,black,transparent)}.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}.eyebrow,.section-kicker{display:inline-block;padding:5px 12px;border-radius:99px;background:#ffffff16;border:1px solid #ffffff2a;color:#ffe6a6;font-size:12px;font-weight:800}.hero h1{font-size:clamp(34px,5vw,55px);line-height:1.35;margin:16px 0}.hero h1 span{color:var(--gold)}.hero-copy{font-size:17px;max-width:690px;color:#d4e0eb}.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:25px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 17px;border:1px solid transparent;border-radius:12px;text-decoration:none;font-weight:800;font-size:14px;cursor:pointer}.btn-gold{background:var(--gold);color:var(--navy)}.btn-glass{background:#ffffff12;border-color:#ffffff45;color:#fff}.btn-blue{background:var(--navy2);color:#fff}.hero-points{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.hero-points span{font-size:12px;color:#dce7ef;background:#ffffff0c;border:1px solid #ffffff21;padding:6px 10px;border-radius:99px}.hero-visual{min-height:320px;position:relative;border:1px solid #ffffff25;border-radius:30px;background:linear-gradient(145deg,#ffffff16,#ffffff04);display:grid;place-items:center;overflow:hidden}.map-lines{position:absolute;inset:0;background:repeating-radial-gradient(ellipse at 47% 45%,transparent 0 17px,#ffffff15 18px 19px,transparent 20px 32px);opacity:.9}.survey-ring{width:205px;height:205px;position:relative;display:grid;place-items:center;border:1px solid #ffffff77;border-radius:50%;background:radial-gradient(circle,#f9bf4226,transparent 68%)}.survey-ring:before,.survey-ring:after{content:"";position:absolute;background:#ffffff55}.survey-ring:before{width:255px;height:1px}.survey-ring:after{width:1px;height:255px}.instrument{font-size:78px;z-index:1;filter:drop-shadow(0 8px 12px #0005)}.visual-tag{position:absolute;bottom:17px;right:17px;left:17px;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;background:#071728a8;border:1px solid #ffffff20;border-radius:13px;padding:11px 13px}.visual-tag strong{display:block}.visual-tag small{color:#cbdbe7}.visual-chip{font-size:11px;color:#ffe6a6}
-.trustbar{background:#fff;border-bottom:1px solid var(--line)}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:17px 0}.trust-item{display:flex;align-items:center;justify-content:center;gap:9px;font-weight:700;font-size:13px;color:#36536a}.trust-icon{font-size:21px}section{padding:68px 0}.section-head{text-align:center;max-width:780px;margin:0 auto 31px}.section-head .section-kicker{background:#e3eef6;border:0;color:#214e6b}.section-head h2{font-size:clamp(26px,3.6vw,36px);line-height:1.4;margin:12px 0}.section-head p{margin:0;color:var(--muted)}
-.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 8px 25px #082b4809;transition:transform .18s,box-shadow .18s;min-height:145px}.project:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.project-icon{width:88px;height:88px;flex:0 0 88px;display:grid;place-items:center;border-radius:15px;background:#edf4f8;font-size:39px}.project-content{min-width:0;flex:1}.project-content h3{font-size:17px;margin:0 0 7px;color:var(--navy)}.project-content p{font-size:13px;color:var(--muted);margin:0 0 9px}.project-content small{display:inline-block;color:#1f6488;background:#edf7fb;border-radius:99px;padding:4px 9px;font-size:11px}
-.formats-section{background:#eaf1f6}.formats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.format{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px 10px;text-align:center}.format strong{display:block;color:var(--navy);font-size:15px;direction:ltr}.format span{display:block;font-size:12px;color:var(--muted);margin-top:5px}.note{max-width:900px;margin:18px auto 0;color:#586d7e;font-size:12px;text-align:center}
-.download-panel{background:linear-gradient(120deg,#0b2340,#164e72);border-radius:24px;padding:34px;color:#fff;display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:center;box-shadow:var(--shadow)}.download-panel .section-kicker{color:#ffdd83}.download-panel h2{font-size:clamp(26px,3.4vw,35px);margin:10px 0}.download-panel p{color:#d4e1eb}.download-meta{display:flex;gap:9px;flex-wrap:wrap}.download-meta span{font-size:11px;color:#e3edf5;border:1px solid #ffffff30;border-radius:99px;padding:5px 9px}.download-action{display:flex;flex-direction:column;gap:11px;align-items:stretch}.download-action small{font-size:12px;color:#c8d7e3}.trial-card{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}.trial-panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow)}.trial-panel h3{margin:8px 0;color:var(--navy)}.trial-panel p{margin:8px 0;color:var(--muted);font-size:14px}.trial-email{display:inline-block;direction:ltr;unicode-bidi:embed;font-weight:800;color:var(--blue);overflow-wrap:anywhere;margin:8px 0}.trial-label{display:inline-block;padding:4px 11px;border-radius:999px;background:#fff2cc;color:#795300;font-weight:800;font-size:.8rem}.about-box{background:#fff;border:1px solid var(--line);padding:27px;border-radius:18px;text-align:center;max-width:850px;margin:auto}.about-box p{color:var(--muted);margin-bottom:0}.legal-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.legal{background:#fff;border:1px solid var(--line);border-radius:17px;padding:23px}.legal h3{margin-top:0}.legal p,.legal li{font-size:13px;color:#526779}.legal ul{padding-right:20px}.legal a{color:var(--blue);overflow-wrap:anywhere}
-footer{background:#071728;color:#fff;padding:31px 0 18px}.footer-main{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;flex-wrap:wrap}.footer-brand{font-weight:800}.footer-brand small{display:block;color:#bdccda;font-weight:400}.footerlinks{display:flex;gap:14px;flex-wrap:wrap}.footerlinks a{font-size:12px;color:#d8e3ec;text-decoration:none}.copyright{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid #ffffff20;margin-top:24px;padding-top:15px;color:#aabaca;font-size:11px}
-@media(max-width:900px){.navlinks{gap:10px}.navlinks a{font-size:12px}.hero-grid{gap:20px}.formats{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:720px){.navlinks{display:none;position:absolute;top:74px;left:0;right:0;padding:15px;background:var(--navy);border:1px solid #ffffff20;border-radius:0 0 14px 14px;align-items:stretch;flex-direction:column}.navlinks.open{display:flex}.navlinks a{padding:6px}.menu{display:block}.hero-grid,.download-panel{grid-template-columns:1fr}.hero-visual{min-height:260px}.trust-grid{grid-template-columns:repeat(2,1fr)}.trial-card,.legal-grid{grid-template-columns:1fr}.projects{grid-template-columns:1fr}.formats{grid-template-columns:repeat(2,1fr)}section{padding:52px 0}.download-panel{padding:24px}.footer-main{flex-direction:column}.project{gap:12px;padding:14px}.project-icon{width:76px;height:76px;flex-basis:76px;font-size:34px}.project-content h3{font-size:15px}.project-content p{font-size:12px}}
+:root{
+--navy:#0b2340;--navy2:#123b60;--blue:#176b96;
+--gold:#f9bf42;--ink:#172c40;--muted:#64778a;
+--paper:#f4f7fb;--line:#dce5ee;--white:#fff;
+--shadow:0 16px 45px #082b4812
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.85}
+a{color:inherit}
+.wrap{width:min(1160px,92%);margin:auto}
+
+header{position:sticky;top:0;z-index:20;background:#0b2340f5;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff20;color:#fff}
+.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px;position:relative}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff}
+.brand-mark{width:45px;height:45px;display:grid;place-items:center;border-radius:14px;background:var(--gold);color:var(--navy);font-size:25px;font-weight:900}
+.brand strong{display:block;font-size:15px}
+.brand small{display:block;color:#c7d9e7;font-size:11px}
+.navlinks{display:flex;align-items:center;gap:17px;flex-wrap:wrap}
+.navlinks a{font-size:13px;text-decoration:none;color:#e5edf5}
+.navlinks a:hover,.footerlinks a:hover{color:var(--gold)}
+.nav-cta{padding:8px 13px;border-radius:10px;background:var(--gold)!important;color:var(--navy)!important;font-weight:800}
+.menu{display:none;border:1px solid #ffffff66;background:transparent;color:white;border-radius:10px;padding:8px 11px}
+
+.hero{overflow:hidden;color:#fff;background:radial-gradient(ellipse at 80% 12%,#20547d 0,transparent 42%),linear-gradient(125deg,#071728,#123b60 65%,#0b2340);padding:76px 0 68px;position:relative}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#fff0 95%,#ffffff0d 96%),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:35px 35px;mask-image:linear-gradient(to left,black,transparent)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}
+.eyebrow,.section-kicker{display:inline-block;padding:5px 12px;border-radius:99px;background:#ffffff16;border:1px solid #ffffff2a;color:#ffe6a6;font-size:12px;font-weight:800}
+.hero h1{font-size:clamp(34px,5vw,55px);line-height:1.35;margin:16px 0}
+.hero h1 span{color:var(--gold)}
+.hero-copy{font-size:17px;max-width:690px;color:#d4e0eb}
+.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:25px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 17px;border:1px solid transparent;border-radius:12px;text-decoration:none;font-weight:800;font-size:14px;cursor:pointer}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-glass{background:#ffffff12;border-color:#ffffff45;color:#fff}
+.btn-blue{background:var(--navy2);color:#fff}
+.hero-points{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.hero-points span{font-size:12px;color:#dce7ef;background:#ffffff0c;border:1px solid #ffffff21;padding:6px 10px;border-radius:99px}
+.hero-visual{min-height:320px;position:relative;border:1px solid #ffffff25;border-radius:30px;background:linear-gradient(145deg,#ffffff16,#ffffff04);display:grid;place-items:center;overflow:hidden}
+.map-lines{position:absolute;inset:0;background:repeating-radial-gradient(ellipse at 47% 45%,transparent 0 17px,#ffffff15 18px 19px,transparent 20px 32px)}
+.survey-ring{width:205px;height:205px;position:relative;display:grid;place-items:center;border:1px solid #ffffff77;border-radius:50%;background:radial-gradient(circle,#f9bf4226,transparent 68%)}
+.survey-ring:before,.survey-ring:after{content:"";position:absolute;background:#ffffff55}
+.survey-ring:before{width:255px;height:1px}
+.survey-ring:after{width:1px;height:255px}
+.instrument{font-size:78px;z-index:1}
+.visual-tag{position:absolute;bottom:17px;right:17px;left:17px;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;background:#071728a8;border:1px solid #ffffff20;border-radius:13px;padding:11px 13px}
+.visual-tag strong{display:block}
+.visual-tag small{color:#cbdbe7}
+.visual-chip{font-size:11px;color:#ffe6a6}
+
+.trustbar{background:#fff;border-bottom:1px solid var(--line)}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:17px 0}
+.trust-item{display:flex;align-items:center;justify-content:center;gap:9px;font-weight:700;font-size:13px;color:#36536a}
+.trust-icon{font-size:21px}
+section{padding:68px 0}
+.section-head{text-align:center;max-width:780px;margin:0 auto 31px}
+.section-head .section-kicker{background:#e3eef6;border:0;color:#214e6b}
+.section-head h2{font-size:clamp(26px,3.6vw,36px);line-height:1.4;margin:12px 0}
+.section-head p{margin:0;color:var(--muted)}
+
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.project{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 8px 25px #082b4809;min-height:145px}
+.project-icon{width:88px;height:88px;flex:0 0 88px;display:grid;place-items:center;border-radius:15px;background:#edf4f8;font-size:39px}
+.project-content{min-width:0;flex:1}
+.project-content h3{font-size:17px;margin:0 0 7px;color:var(--navy)}
+.project-content p{font-size:13px;color:var(--muted);margin:0 0 9px}
+.project-content small{display:inline-block;color:#1f6488;background:#edf7fb;border-radius:99px;padding:4px 9px;font-size:11px}
+
+.formats-section{background:#eaf1f6}
+.formats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.format{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px 10px;text-align:center}
+.format strong{display:block;color:var(--navy);font-size:15px;direction:ltr}
+.format span{display:block;font-size:12px;color:var(--muted);margin-top:5px}
+.note{max-width:900px;margin:18px auto 0;color:#586d7e;font-size:12px;text-align:center}
+
+.download-panel{background:linear-gradient(120deg,#0b2340,#164e72);border-radius:24px;padding:34px;color:#fff;display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:center;box-shadow:var(--shadow)}
+.download-panel .section-kicker{color:#ffdd83}
+.download-panel h2{font-size:clamp(26px,3.4vw,35px);margin:10px 0}
+.download-panel p{color:#d4e1eb}
+.download-meta{display:flex;gap:9px;flex-wrap:wrap}
+.download-meta span{font-size:11px;color:#e3edf5;border:1px solid #ffffff30;border-radius:99px;padding:5px 9px}
+.download-action{display:flex;flex-direction:column;gap:11px;align-items:stretch}
+.download-action small{font-size:12px;color:#c8d7e3}
+
+.stats-strip{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:15px}
+.stat-box{background:#ffffff12;border:1px solid #ffffff2c;border-radius:13px;padding:12px;text-align:center}
+.stat-box strong{display:block;color:var(--gold);font-size:25px;line-height:1.4;font-variant-numeric:tabular-nums}
+.stat-box span{font-size:11px;color:#dce7ef}
+.stats-note{font-size:10px!important;color:#c8d7e3!important;margin:7px 0 0!important;text-align:center}
+
+.rating-section{padding-top:12px}
+.rating-card{max-width:900px;margin:auto;background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+.rating-card h3{margin:0 0 5px;color:var(--navy)}
+.rating-card p{margin:0;color:var(--muted);font-size:13px}
+.rating-summary{text-align:center}
+.rating-average{font-size:34px;font-weight:900;color:var(--navy);line-height:1.3}
+.rating-stars{color:#e6a400;letter-spacing:3px;font-size:25px;direction:ltr}
+.rating-count{font-size:12px;color:var(--muted)}
+.rate-controls{display:flex;gap:7px;justify-content:center;direction:ltr;margin:10px 0}
+.star-button{border:0;background:#f1f4f7;color:#9aa7b3;border-radius:10px;width:42px;height:42px;font-size:25px;cursor:pointer}
+.star-button.selected,.star-button:hover{color:#e6a400;background:#fff5d8}
+.star-button:disabled{opacity:.6;cursor:wait}
+.rating-status{font-size:12px!important;text-align:center;min-height:23px}
+
+.trial-card{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.trial-panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow)}
+.trial-panel h3{margin:8px 0;color:var(--navy)}
+.trial-panel p{margin:8px 0;color:var(--muted);font-size:14px}
+.trial-email{display:inline-block;direction:ltr;unicode-bidi:embed;font-weight:800;color:var(--blue);overflow-wrap:anywhere;margin:8px 0}
+.trial-label{display:inline-block;padding:4px 11px;border-radius:999px;background:#fff2cc;color:#795300;font-weight:800;font-size:.8rem}
+.about-box{background:#fff;border:1px solid var(--line);padding:27px;border-radius:18px;text-align:center;max-width:850px;margin:auto}
+.about-box p{color:var(--muted);margin-bottom:0}
+.legal-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.legal{background:#fff;border:1px solid var(--line);border-radius:17px;padding:23px}
+.legal h3{margin-top:0}
+.legal p,.legal li{font-size:13px;color:#526779}
+.legal ul{padding-right:20px}
+.legal a{color:var(--blue);overflow-wrap:anywhere}
+
+footer{background:#071728;color:#fff;padding:31px 0 18px}
+.footer-main{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.footer-brand{font-weight:800}
+.footer-brand small{display:block;color:#bdccda;font-weight:400}
+.footerlinks{display:flex;gap:14px;flex-wrap:wrap}
+.footerlinks a{font-size:12px;color:#d8e3ec;text-decoration:none}
+.copyright{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid #ffffff20;margin-top:24px;padding-top:15px;color:#aabaca;font-size:11px}
+
+@media(max-width:900px){
+.navlinks{gap:10px}
+.navlinks a{font-size:12px}
+.hero-grid{gap:20px}
+.formats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:720px){
+.navlinks{display:none;position:absolute;top:74px;left:0;right:0;padding:15px;background:var(--navy);border:1px solid #ffffff20;border-radius:0 0 14px 14px;align-items:stretch;flex-direction:column}
+.navlinks.open{display:flex}
+.navlinks a{padding:6px}
+.menu{display:block}
+.hero-grid,.download-panel{grid-template-columns:1fr}
+.hero-visual{min-height:260px}
+.trust-grid{grid-template-columns:repeat(2,1fr)}
+.trial-card,.legal-grid,.rating-card{grid-template-columns:1fr}
+.projects{grid-template-columns:1fr}
+.formats{grid-template-columns:repeat(2,1fr)}
+section{padding:52px 0}
+.download-panel{padding:24px}
+.footer-main{flex-direction:column}
+.project{gap:12px;padding:14px}
+.project-icon{width:76px;height:76px;flex-basis:76px;font-size:34px}
+.project-content h3{font-size:15px}
+.project-content p{font-size:12px}
+.rating-section{padding-top:5px}
+}
 </style>
 </head>
+
 <body>
-<header><div class="wrap nav">
-<a class="brand" href="#top" aria-label="SurveyQuant الرئيسية"><span class="brand-mark">SQ</span><span><strong>مكتب فني مساحة</strong><small>SurveyQuant · حلول مساحية لأندرويد</small></span></a>
+<header>
+<div class="wrap nav">
+<a class="brand" href="#top" aria-label="SurveyQuant الرئيسية">
+<span class="brand-mark">SQ</span>
+<span><strong>مكتب فني مساحة</strong><small>SurveyQuant · حلول مساحية لأندرويد</small></span>
+</a>
 <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="navlinks">القائمة ☰</button>
-<nav class="navlinks" id="navlinks" aria-label="القائمة الرئيسية"><a href="#projects">المشروعات</a><a href="#formats">الملفات</a><a href="#trial">التواصل</a><a href="#about">عن التطبيق</a><a class="nav-cta" href="#download">تحميل التطبيق</a></nav>
-</div></header>
+<nav class="navlinks" id="navlinks" aria-label="القائمة الرئيسية">
+<a href="#projects">المشروعات</a>
+<a href="#formats">الملفات</a>
+<a href="#trial">التواصل</a>
+<a href="#about">عن التطبيق</a>
+<a class="nav-cta" href="#download">تحميل التطبيق</a>
+</nav>
+</div>
+</header>
+
 <main id="top">
-<section class="hero"><div class="wrap hero-grid"><div>
+
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
 <span class="eyebrow">الإصدار 1.0.224 · مجاني بالكامل</span>
 <h1>شغلك المساحي،<br><span>من الرفع إلى اللوحة</span></h1>
 <p class="hero-copy">تطبيق <strong>مكتب فني مساحة SurveyQuant</strong> يجمع أدوات مساحية وهندسية في هاتف أندرويد، لحساب الكميات والمناسيب، والتعامل مع ملفات الرسم والبيانات المساحية.</p>
-<div class="actions"><a class="btn btn-gold" href="https://github.com/aboabdalla72229-hash/SurveyQuantAndroid_v1.0.57/releases/download/v1.0.224/SurveyQuant_v1.0.224_FREE_ANDROID.apk">⬇ تنزيل التطبيق · v1.0.224</a><a class="btn btn-glass" href="#projects">استكشف المشروعات ↓</a></div>
-<div class="hero-points"><span>📱 Android</span><span>📐 حساب كميات ومناسيب</span><span>🗺️ إسقاط ورسومات CAD</span><span>📊 استخراج بيانات</span></div>
-</div><div class="hero-visual" role="img" aria-label="رسم توضيحي لأعمال المساحة والخرائط"><div class="map-lines"></div><div class="survey-ring"><span class="instrument">📐</span></div><div class="visual-tag"><div><strong>SurveyQuant</strong><small>مكتب فني مساحة · أدواتك في مكان واحد</small></div><span class="visual-chip">GIS · CAD · Surveying</span></div></div>
-</div></section>
-<div class="trustbar"><div class="wrap trust-grid"><div class="trust-item"><span class="trust-icon">📐</span> تسعة مشروعات مساحية</div><div class="trust-item"><span class="trust-icon">🧮</span> حسابات مساحية وهندسية</div><div class="trust-item"><span class="trust-icon">🗂️</span> تحويل وفلترة الملفات</div><div class="trust-item"><span class="trust-icon">📥</span> إسقاط واستخراج بيانات</div></div></div>
-<section id="projects"><div class="wrap"><div class="section-head"><span class="section-kicker">داخل التطبيق</span><h2>مشروعات وأدوات لمهام المكتب الفني</h2><p>تعرف على المشروعات الموجودة داخل تطبيق SurveyQuant واستخدام كل مشروع باختصار.</p></div><div class="projects">
+<div class="actions">
+<a class="btn btn-gold" href="https://github.com/aboabdalla72229-hash/SurveyQuantAndroid_v1.0.57/releases/download/v1.0.224/SurveyQuant_v1.0.224_FREE_ANDROID.apk">⬇ تنزيل التطبيق · v1.0.224</a>
+<a class="btn btn-glass" href="#projects">استكشف المشروعات ↓</a>
+</div>
+<div class="hero-points">
+<span>📱 Android</span><span>📐 حساب كميات ومناسيب</span><span>🗺️ إسقاط ورسومات CAD</span><span>📊 استخراج بيانات</span>
+</div>
+</div>
+<div class="hero-visual" role="img" aria-label="رسم توضيحي لأعمال المساحة والخرائط">
+<div class="map-lines"></div>
+<div class="survey-ring"><span class="instrument">📐</span></div>
+<div class="visual-tag">
+<div><strong>SurveyQuant</strong><small>مكتب فني مساحة · أدواتك في مكان واحد</small></div>
+<span class="visual-chip">GIS · CAD · Surveying</span>
+</div>
+</div>
+</div>
+</section>
+
+<div class="trustbar">
+<div class="wrap trust-grid">
+<div class="trust-item"><span class="trust-icon">📐</span> تسعة مشروعات مساحية</div>
+<div class="trust-item"><span class="trust-icon">🧮</span> حسابات مساحية وهندسية</div>
+<div class="trust-item"><span class="trust-icon">🗂️</span> تحويل وفلترة الملفات</div>
+<div class="trust-item"><span class="trust-icon">📥</span> إسقاط واستخراج بيانات</div>
+</div>
+</div>
+
+<section id="projects">
+<div class="wrap">
+<div class="section-head">
+<span class="section-kicker">داخل التطبيق</span>
+<h2>مشروعات وأدوات لمهام المكتب الفني</h2>
+<p>تعرف على المشروعات الموجودة داخل تطبيق SurveyQuant واستخدام كل مشروع باختصار.</p>
+</div>
+<div class="projects">
+
 <article class="project"><div class="project-icon">🧮</div><div class="project-content"><h3>حساب الكميات</h3><p>أدوات مساعدة لحساب ومراجعة كميات الأعمال المساحية ومقارنة المناسيب والطبقات حسب بيانات المشروع.</p><small>حصر ومراجعة الكميات</small></div></article>
+
 <article class="project"><div class="project-icon">📏</div><div class="project-content"><h3>استخراج المناسيب بالـ Layer</h3><p>استخراج قيم المناسيب المرتبطة بطبقات الرسم لتسهيل مراجعتها والاستفادة منها في العمل.</p><small>قراءة بيانات الطبقات</small></div></article>
+
 <article class="project"><div class="project-icon">🛣️</div><div class="project-content"><h3>مشروع الطرق</h3><p>أدوات مساعدة لأعمال الطرق مثل المحطات والمناسيب والحسابات المرتبطة بمسار الطريق.</p><small>محطات ومناسيب الطرق</small></div></article>
+
 <article class="project"><div class="project-icon">💧</div><div class="project-content"><h3>الصرف والمواسير</h3><p>تنظيم ومراجعة بيانات خطوط الصرف والمواسير ومناسيبها وفق مدخلات المشروع.</p><small>بيانات الشبكات والمناسيب</small></div></article>
+
 <article class="project"><div class="project-icon">🔄</div><div class="project-content"><h3>تحويل الملفات إلى DXF</h3><p>تحويل ملفات البيانات المساحية المدعومة إلى ملف DXF لاستخدامه وفتحه في برامج CAD.</p><small>تحويل إلى DXF</small></div></article>
+
 <article class="project"><div class="project-icon">🧹</div><div class="project-content"><h3>فلترة الملفات</h3><p>تنقية ملفات البيانات وتجميعها وإزالة التكرار عند توفره، لتجهيز ملف أوضح للعمل.</p><small>تنقية وتجهيز البيانات</small></div></article>
+
 <article class="project"><div class="project-icon">📥</div><div class="project-content"><h3>إسقاط الملفات</h3><p>إسقاط بيانات ملف مساحي على لوحة الرسم المطلوبة لتجهيز البيانات في موضعها.</p><small>إسقاط البيانات على اللوحات</small></div></article>
+
 <article class="project"><div class="project-icon">📄</div><div class="project-content"><h3>تحويل PDF إلى DXF</h3><p>تحويل محتوى ملفات PDF المدعومة إلى DXF للاستفادة منه داخل برامج الرسم الهندسي.</p><small>PDF إلى DXF</small></div></article>
+
 <article class="project"><div class="project-icon">📊</div><div class="project-content"><h3>استخراج البيانات</h3><p>استيراد لوحات DXF وDWG واستخراج النقاط، مع تصدير لوحة DXF وجداول النقاط بصيغ SDR33 وPNT وCSV وTXT وExcel.</p><small>استخراج بيانات اللوحات · V1.0.224</small></div></article>
-</div></div></section>
-<section class="formats-section" id="formats"><div class="wrap"><div class="section-head"><span class="section-kicker">ملفات ومخرجات</span><h2>صيغ مساحية شائعة</h2><p>تتحدد إمكانية الاستيراد أو التصدير حسب الأداة المختارة داخل التطبيق.</p></div><div class="formats">
-<div class="format"><strong>DXF / DWG</strong><span>لوحات ورسومات CAD</span></div><div class="format"><strong>SDR33</strong><span>تصدير نقاط بصيغة Sokkia</span></div><div class="format"><strong>PNT</strong><span>تصدير نقاط بصيغة Topcon</span></div><div class="format"><strong>CSV / TXT</strong><span>جداول وإحداثيات النقاط</span></div><div class="format"><strong>XLSX</strong><span>جداول Excel</span></div><div class="format"><strong>PDF</strong><span>تقارير ومخرجات حسب الأداة</span></div></div><p class="note">ملفات SDR33 وPNT تُنشأ وفق الصيغة المحددة داخل التطبيق. يُنصح بتجربة ملف صغير على جهاز Total Station والتأكد من إعدادات الجهاز قبل استخدام النتائج في العمل.</p></div></section>
-<section id="download"><div class="wrap"><div class="download-panel"><div><span class="section-kicker">أحدث إصدار · 1.0.224</span><h2>نزّل التطبيق على هاتف أندرويد</h2><p>حمّل إصدار SurveyQuant المجاني من مستودع التطبيق الرسمي على GitHub. يتضمن الإصدار تحديثات استخراج البيانات وتصدير النقاط.</p><div class="download-meta"><span>الإصدار v1.0.224</span><span>Android APK</span><span>مجاني بدون اشتراكات</span></div></div><div class="download-action"><a class="btn btn-gold" href="https://github.com/aboabdalla72229-hash/SurveyQuantAndroid_v1.0.57/releases/download/v1.0.224/SurveyQuant_v1.0.224_FREE_ANDROID.apk">⬇ تحميل التطبيق مجانًا</a><small>بعد نشر الإصدار على GitHub، افتح ملف APK واتبع تعليمات التثبيت على أندرويد.</small></div></div></div></section>
-<section id="trial"><div class="wrap"><div class="section-head"><span class="section-kicker">مجاني بالكامل</span><h2>استخدم SurveyQuant بدون اشتراكات</h2><p>تطبيق مكتب فني مساحة متاح مجانًا، بدون رسوم شهرية أو سنوية أو فترات تجريبية محدودة.</p></div><div class="trial-card"><article class="trial-panel"><span class="trial-label">مجاني 100%</span><h3>حمّل التطبيق وابدأ العمل</h3><p>استمتع بالأدوات المساحية والهندسية المتاحة داخل التطبيق بدون الحاجة إلى شراء اشتراك.</p><a class="btn btn-gold" href="#download">تحميل التطبيق</a></article><article class="trial-panel" id="contact"><h3>تواصل معنا</h3><p>للاستفسار أو الإبلاغ عن مشكلة أو اقتراح تطوير جديد، تواصل مع مطوّر SurveyQuant عبر البريد الإلكتروني:</p><a class="trial-email" href="mailto:abo.abdalla72229@gmail.com">abo.abdalla72229@gmail.com</a></article></div></div></section>
-<section id="about"><div class="wrap"><div class="section-head"><span class="section-kicker">عن المشروع</span><h2>مكتب فني مساحة · SurveyQuant</h2><p>تطبيق أندرويد موجّه لأعمال المساحة والمكتب الفني، يجمع أدوات لحساب الكميات والمناسيب والتعامل مع الرسومات والبيانات الميدانية في مكان واحد.</p></div><div class="about-box"><strong>ملاحظة مهمة</strong><p>تختلف الوظائف المتاحة حسب إصدار التطبيق ونوع الملف. راجع النتائج الحسابية والمدخلات ووحدات القياس فنيًا قبل اعتماد أي نتيجة في أعمال التنفيذ.</p></div></div></section>
-<section id="policies"><div class="wrap"><div class="section-head"><span class="section-kicker">الخصوصية والشروط</span><h2>معلومات قانونية</h2><p>يمكنك قراءة سياسة الخصوصية وسياسة الاسترداد المنشورتين على الموقع.</p></div><div class="legal-grid"><article class="legal"><h3>سياسة الخصوصية</h3><p>قد يختار المستخدم ملفات من جهازه لمعالجتها باستخدام وظائف التطبيق وإنشاء ملفات ناتجة عنها. راجع أذونات الإصدار المثبّت والخدمات المرتبطة به قبل افتراض عدم جمع أو إرسال أي بيانات.</p><a class="btn btn-blue" href="privacy-policy.html">قراءة سياسة الخصوصية</a></article><article class="legal"><h3>سياسة الاسترداد</h3><p>اطّلع على السياسة المنشورة على الموقع للحصول على تفاصيلها وشروطها.</p><a class="btn btn-blue" href="refund-policy.html">قراءة سياسة الاسترداد</a></article></div></div></section>
+
+</div>
+</div>
+</section>
+
+<section class="formats-section" id="formats">
+<div class="wrap">
+<div class="section-head">
+<span class="section-kicker">ملفات ومخرجات</span>
+<h2>صيغ مساحية شائعة</h2>
+<p>تتحدد إمكانية الاستيراد أو التصدير حسب الأداة المختارة داخل التطبيق.</p>
+</div>
+<div class="formats">
+<div class="format"><strong>DXF / DWG</strong><span>لوحات ورسومات CAD</span></div>
+<div class="format"><strong>SDR33</strong><span>تصدير نقاط بصيغة Sokkia</span></div>
+<div class="format"><strong>PNT</strong><span>تصدير نقاط بصيغة Topcon</span></div>
+<div class="format"><strong>CSV / TXT</strong><span>جداول وإحداثيات النقاط</span></div>
+<div class="format"><strong>XLSX</strong><span>جداول Excel</span></div>
+<div class="format"><strong>PDF</strong><span>تقارير ومخرجات حسب الأداة</span></div>
+</div>
+<p class="note">ملفات SDR33 وPNT تُنشأ وفق الصيغة المحددة داخل التطبيق. يُنصح بتجربة ملف صغير على جهاز Total Station والتأكد من إعدادات الجهاز قبل استخدام النتائج في العمل.</p>
+</div>
+</section>
+
+<section id="download">
+<div class="wrap">
+<div class="download-panel">
+<div>
+<span class="section-kicker">أحدث إصدار · 1.0.224</span>
+<h2>نزّل التطبيق على هاتف أندرويد</h2>
+<p>حمّل إصدار SurveyQuant المجاني من مستودع التطبيق الرسمي على GitHub. يتضمن الإصدار تحديثات استخراج البيانات وتصدير النقاط.</p>
+<div class="download-meta">
+<span>الإصدار v1.0.224</span><span>Android APK</span><span>مجاني بدون اشتراكات</span>
+</div>
+</div>
+
+<div class="download-action">
+<a class="btn btn-gold" href="https://github.com/aboabdalla72229-hash/SurveyQuantAndroid_v1.0.57/releases/download/v1.0.224/SurveyQuant_v1.0.224_FREE_ANDROID.apk">⬇ تحميل التطبيق مجانًا</a>
+<small>بعد نشر الإصدار على GitHub، افتح ملف APK واتبع تعليمات التثبيت على أندرويد.</small>
+
+<div class="stats-strip" aria-live="polite">
+<div class="stat-box">
+<strong id="allDownloads">...</strong>
+<span>إجمالي تنزيلات ملفات APK</span>
+</div>
+<div class="stat-box">
+<strong id="versionDownloads">...</strong>
+<span>تنزيلات الإصدار v1.0.224</span>
+</div>
+</div>
+<p class="stats-note" id="downloadsStatus">يتم جلب الأرقام مباشرة من إصدارات GitHub.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="rating-section" id="ratings">
+<div class="wrap">
+<div class="section-head">
+<span class="section-kicker">رأي المستخدمين</span>
+<h2>قيّم تطبيق مكتب فني مساحة</h2>
+<p>اختار عدد النجوم المناسب. يمكنك تحديث تقييمك لاحقًا من نفس المتصفح.</p>
+</div>
+
+<div class="rating-card">
+<div>
+<h3>شاركنا تقييمك ⭐</h3>
+<p>التقييمات تُحفظ بشكل مشترك على قاعدة بيانات الموقع وتظهر لجميع الزوار. التصويت مرتبط بمعرّف المتصفح، وليس بحساب شخصي موثّق.</p>
+
+<div class="rate-controls" id="rateControls" aria-label="اختر تقييمك من نجمة إلى خمس نجوم">
+<button class="star-button" data-rating="1" aria-label="نجمة واحدة">★</button>
+<button class="star-button" data-rating="2" aria-label="نجمتان">★</button>
+<button class="star-button" data-rating="3" aria-label="ثلاث نجوم">★</button>
+<button class="star-button" data-rating="4" aria-label="أربع نجوم">★</button>
+<button class="star-button" data-rating="5" aria-label="خمس نجوم">★</button>
+</div>
+<p class="rating-status" id="ratingStatus" aria-live="polite">جارٍ تحميل التقييمات...</p>
+</div>
+
+<div class="rating-summary">
+<div class="rating-average" id="ratingAverage">--</div>
+<div class="rating-stars" id="ratingStars">☆☆☆☆☆</div>
+<div class="rating-count" id="ratingCount">لا توجد تقييمات معروضة بعد</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="trial">
+<div class="wrap">
+<div class="section-head">
+<span class="section-kicker">مجاني بالكامل</span>
+<h2>استخدم SurveyQuant بدون اشتراكات</h2>
+<p>تطبيق مكتب فني مساحة متاح مجانًا، بدون رسوم شهرية أو سنوية أو فترات تجريبية محدودة.</p>
+</div>
+<div class="trial-card">
+<article class="trial-panel">
+<span class="trial-label">مجاني 100%</span>
+<h3>حمّل التطبيق وابدأ العمل</h3>
+<p>استمتع بالأدوات المساحية والهندسية المتاحة داخل التطبيق بدون الحاجة إلى شراء اشتراك.</p>
+<a class="btn btn-gold" href="#download">تحميل التطبيق</a>
+</article>
+<article class="trial-panel" id="contact">
+<h3>تواصل معنا</h3>
+<p>للاستفسار أو الإبلاغ عن مشكلة أو اقتراح تطوير جديد، تواصل مع مطوّر SurveyQuant عبر البريد الإلكتروني:</p>
+<a class="trial-email" href="mailto:abo.abdalla72229@gmail.com">abo.abdalla72229@gmail.com</a>
+</article>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="wrap">
+<div class="section-head">
+<span class="section-kicker">عن المشروع</span>
+<h2>مكتب فني مساحة · SurveyQuant</h2>
+<p>تطبيق أندرويد موجّه لأعمال المساحة والمكتب الفني، يجمع أدوات لحساب الكميات والمناسيب والتعامل مع الرسومات والبيانات الميدانية في مكان واحد.</p>
+</div>
+<div class="about-box">
+<strong>ملاحظة مهمة</strong>
+<p>تختلف الوظائف المتاحة حسب إصدار التطبيق ونوع الملف. راجع النتائج الحسابية والمدخلات ووحدات القياس فنيًا قبل اعتماد أي نتيجة في أعمال التنفيذ.</p>
+</div>
+</div>
+</section>
+
+<section id="policies">
+<div class="wrap">
+<div class="section-head">
+<span class="section-kicker">الخصوصية والشروط</span>
+<h2>معلومات قانونية</h2>
+<p>يمكنك قراءة سياسة الخصوصية وسياسة الاسترداد المنشورتين على الموقع.</p>
+</div>
+<div class="legal-grid">
+<article class="legal">
+<h3>سياسة الخصوصية</h3>
+<p>قد يختار المستخدم ملفات من جهازه لمعالجتها باستخدام وظائف التطبيق وإنشاء ملفات ناتجة عنها. راجع أذونات الإصدار المثبّت والخدمات المرتبطة به قبل افتراض عدم جمع أو إرسال أي بيانات.</p>
+<a class="btn btn-blue" href="privacy-policy.html">قراءة سياسة الخصوصية</a>
+</article>
+<article class="legal">
+<h3>سياسة الاسترداد</h3>
+<p>اطّلع على السياسة المنشورة على الموقع للحصول على تفاصيلها وشروطها.</p>
+<a class="btn btn-blue" href="refund-policy.html">قراءة سياسة الاسترداد</a>
+</article>
+</div>
+</div>
+</section>
+
 </main>
-<footer><div class="wrap"><div class="footer-main"><div class="footer-brand"><strong>مكتب فني مساحة | SurveyQuant</strong><small>من بيانات الرفع إلى لوحة العمل</small></div><nav class="footerlinks"><a href="#projects">المشروعات</a><a href="#download">تحميل التطبيق</a><a href="#trial">التواصل</a><a href="privacy-policy.html">سياسة الخصوصية</a><a href="refund-policy.html">سياسة الاسترداد</a><a href="mailto:abo.abdalla72229@gmail.com">تواصل معنا</a><a href="https://github.com/aboabdalla72229-hash/SurveyQuantAndroid_v1.0.57" target="_blank" rel="noopener">مستودع التطبيق</a></nav></div><div class="copyright"><span>© <span id="year"></span> SurveyQuant. جميع الحقوق محفوظة.</span><span>SurveyQuant تطبيق مجاني بالكامل. لا توجد رسوم اشتراك.</span></div></div></footer>
+
+<footer>
+<div class="wrap">
+<div class="footer-main">
+<div class="footer-brand">
+<strong>مكتب فني مساحة | SurveyQuant</strong>
+<small>من بيانات الرفع إلى لوحة العمل</small>
+</div>
+<nav class="footerlinks">
+<a href="#projects">المشروعات</a>
+<a href="#download">تحميل التطبيق</a>
+<a href="#ratings">التقييمات</a>
+<a href="#trial">التواصل</a>
+<a href="privacy-policy.html">سياسة الخصوصية</a>
+<a href="refund-policy.html">سياسة الاسترداد</a>
+<a href="mailto:abo.abdalla72229@gmail.com">تواصل معنا</a>
+<a href="https://github.com/aboabdalla72229-hash/SurveyQuantAndroid_v1.0.57" target="_blank" rel="noopener">مستودع التطبيق</a>
+</nav>
+</div>
+<div class="copyright">
+<span>© <span id="year"></span> SurveyQuant. جميع الحقوق محفوظة.</span>
+<span>SurveyQuant تطبيق مجاني بالكامل. لا توجد رسوم اشتراك.</span>
+</div>
+</div>
+</footer>
+
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
+
 const menuBtn=document.getElementById('menuBtn');
 const navlinks=document.getElementById('navlinks');
-menuBtn.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
-navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navlinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+
+menuBtn.addEventListener('click',()=>{
+ const open=navlinks.classList.toggle('open');
+ menuBtn.setAttribute('aria-expanded',String(open));
+});
+
+navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+ navlinks.classList.remove('open');
+ menuBtn.setAttribute('aria-expanded','false');
+}));
+
+/* عداد تنزيلات APK من GitHub */
+(async function loadDownloadCounts(){
+ const allEl=document.getElementById('allDownloads');
+ const verEl=document.getElementById('versionDownloads');
+ const statusEl=document.getElementById('downloadsStatus');
+
+ try{
+  let page=1,total=0,versionTotal=0;
+
+  while(page<=10){
+   const response=await fetch(
+    `https://api.github.com/repos/aboabdalla72229-hash/SurveyQuantAndroid_v1.0.57/releases?per_page=100&page=${page}`,
+    {headers:{Accept:'application/vnd.github+json'}}
+   );
+
+   if(!response.ok)throw new Error(`GitHub API ${response.status}`);
+
+   const releases=await response.json();
+
+   for(const release of releases){
+    for(const asset of (release.assets||[])){
+     if(/\.apk$/i.test(asset.name||'')){
+      const count=Number(asset.download_count)||0;
+      total+=count;
+
+      if(release.tag_name==='v1.0.224'){
+       versionTotal+=count;
+      }
+     }
+    }
+   }
+
+   if(releases.length<100)break;
+   page++;
+  }
+
+  allEl.textContent=total.toLocaleString('en-US');
+  verEl.textContent=versionTotal.toLocaleString('en-US');
+
+  statusEl.textContent='الأرقام محدثة من عدادات تنزيل ملفات APK على GitHub، وقد تتأخر قليلًا حسب تحديث GitHub.';
+
+ }catch(error){
+  allEl.textContent='غير متاح';
+  verEl.textContent='غير متاح';
+  statusEl.textContent='تعذر جلب عداد التنزيلات الآن. جرّب تحديث الصفحة لاحقًا.';
+  console.error('GitHub downloads:',error);
+ }
+})();
+
+/* إعداد Supabase */
+const SUPABASE_URL='https://tfqpbixvmdybrnjahmzi.supabase.co';
+
+const SUPABASE_ANON_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRmcXBiaXh2bWR5YnJuamFobXppIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcwNzY5MDcsImV4cCI6MjExMjY1MjkwN30.XCrpF1Tqnh2-f-nB4mGkqxmv9kmI1_ztbAsFcUoc2s';
+
+const ratingStatus=document.getElementById('ratingStatus');
+let myRating=0;
+
+/* إنشاء معرّف ثابت لهذا المتصفح */
+function getVisitorId(){
+ const key='surveyquant_rating_visitor_id';
+ let id=localStorage.getItem(key);
+
+ if(!id){
+  id=(crypto&&crypto.randomUUID)
+   ?crypto.randomUUID()
+   :'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{
+     const r=Math.random()*16|0;
+     return(c==='x'?r:(r&3|8)).toString(16);
+    });
+
+  localStorage.setItem(key,id);
+ }
+
+ return id;
+}
+
+/* تلوين النجوم */
+function paintStars(value){
+ document.querySelectorAll('.star-button').forEach(button=>{
+  const selected=Number(button.dataset.rating)<=value;
+  button.classList.toggle('selected',selected);
+  button.setAttribute('aria-pressed',String(Number(button.dataset.rating)===value));
+ });
+}
+
+/* عرض متوسط التقييمات وعددها */
+function displayStats(data){
+ const row=Array.isArray(data)?(data[0]||{}):(data||{});
+
+ const average=Number(
+  row.average_rating??
+  row.avg_rating??
+  row.average??
+  row.avg??0
+ );
+
+ const count=Number(
+  row.total_ratings??
+  row.rating_count??
+  row.count??
+  row.total??0
+ );
+
+ document.getElementById('ratingAverage').textContent=
+  count?average.toFixed(1):'--';
+
+ const stars=count
+  ?Math.max(0,Math.min(5,Math.round(average)))
+  :0;
+
+ document.getElementById('ratingStars').textContent=
+  '★'.repeat(stars)+'☆'.repeat(5-stars);
+
+ document.getElementById('ratingCount').textContent=
+  count
+   ?`${count.toLocaleString('ar-EG')} تقييم`
+   :'لا توجد تقييمات حتى الآن';
+}
+
+/* استدعاء دوال قاعدة البيانات */
+async function supabaseRpc(name,body){
+ const response=await fetch(
+  `${SUPABASE_URL}/rest/v1/rpc/${name}`,
+  {
+   method:'POST',
+   headers:{
+    apikey:SUPABASE_ANON_KEY,
+    Authorization:`Bearer ${SUPABASE_ANON_KEY}`,
+    'Content-Type':'application/json'
+   },
+   body:JSON.stringify(body||{})
+  }
+ );
+
+ if(!response.ok){
+  const message=await response.text();
+  throw new Error(message||`Supabase ${response.status}`);
+ }
+
+ return response.json();
+}
+
+/* تحميل التقييمات الحالية */
+async function loadRatings(){
+ try{
+  const stats=await supabaseRpc('get_app_rating_stats',{});
+  displayStats(stats);
+  ratingStatus.textContent='اختار من نجمة إلى خمس نجوم لتسجيل تقييمك.';
+ }catch(error){
+  ratingStatus.textContent='تعذر تحميل التقييمات. تأكد من إعدادات قاعدة البيانات ثم حدّث الصفحة.';
+  console.error('SurveyQuant ratings:',error);
+ }
+}
+
+/* تسجيل تقييم الزائر */
+document.getElementById('rateControls').addEventListener('click',async event=>{
+ const button=event.target.closest('button[data-rating]');
+ if(!button)return;
+
+ const rating=Number(button.dataset.rating);
+
+ document.querySelectorAll('.star-button').forEach(b=>b.disabled=true);
+ ratingStatus.textContent='جارٍ حفظ تقييمك...';
+
+ try{
+  const result=await supabaseRpc(
+   'submit_app_rating',
+   {
+    p_visitor_id:getVisitorId(),
+    p_rating:rating
+   }
+  );
+
+  myRating=rating;
+  paintStars(myRating);
+  displayStats(result);
+
+  ratingStatus.textContent='تم حفظ تقييمك بنجاح. يمكنك تغييره في أي وقت من هذا المتصفح.';
+
+ }catch(error){
+  ratingStatus.textContent='لم يتم حفظ التقييم. تأكد من اتصال قاعدة البيانات وحاول مرة أخرى.';
+  console.error('SurveyQuant submit rating:',error);
+
+ }finally{
+  document.querySelectorAll('.star-button').forEach(b=>b.disabled=false);
+ }
+});
+
+loadRatings();
 </script>
 </body>
 </html>
